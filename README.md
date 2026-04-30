@@ -1,6 +1,6 @@
 # Hi, I'm Kavya 👋
 
-I'm a PM who builds AI tools to solve her own problems — and actually uses them.
+I'm a PM who builds AI tools to solve her own problems and uses them on a daily basis. 
 
 Most of my work sits at the crossover between product thinking and real code: shipped apps, working tools, and hands-on experiments across AI, travel, and productivity.
 
